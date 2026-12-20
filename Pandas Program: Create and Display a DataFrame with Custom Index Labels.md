@@ -17,8 +17,21 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+import pandas as pd
 
+data = {
+    'Name': ['Ram', 'Sam', 'Ravi'],
+    'Age': [20, 21, 22],
+    'Mark': [85, 90, 95]
+}
+
+df = pd.DataFrame(data, index=['A', 'B', 'C'])
+
+print(df)
 ## Output
+<img width="1317" height="887" alt="image" src="https://github.com/user-attachments/assets/3d58b6e7-222c-4719-a8b6-936e94df4a42" />
+
 
 ## Result
+thus the  **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows was successfully exicuted
+
